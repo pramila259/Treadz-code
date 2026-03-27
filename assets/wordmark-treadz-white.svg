@@ -1,0 +1,14 @@
+<svg width="640" height="120" viewBox="0 0 640 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="120" fill="transparent"/>
+  <text
+    x="16"
+    y="82"
+    fill="#FFF8EE"
+    font-family="Kanit, Arial, sans-serif"
+    font-size="78"
+    font-style="italic"
+    font-weight="800"
+    letter-spacing="2"
+  >TREADZ</text>
+  <path d="M345 22L372 44V61L344 40L317 61V44L345 22Z" fill="#FF7A00"/>
+</svg>
