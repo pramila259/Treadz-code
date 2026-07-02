@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TREADZ Account | Member Access</title>
+  <meta name="description" content="Sign in to your TREADZ account, track orders, view wishlist items, manage saved addresses, and access member rewards.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Kanit:wght@600;700;800&family=Outfit:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="account">
+  <div class="cursor-orb" aria-hidden="true"></div>
+  <div class="site-shell premium-shell">
+    <header class="site-header premium-header" data-header>
+      <a class="brand-mark brand-text" href="index.html" aria-label="TREADZ home">
+        <span>TREADZ</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Open navigation">Menu</button>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="collection.html">Shop</a>
+        <a href="my-orders.html">Track</a>
+        <a href="checkout.html">Checkout</a>
+        <a class="nav-cta" href="collection.html">Explore</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="account-hero section-theme" data-cursor-theme="launch">
+        <div class="account-hero-copy">
+          <p class="eyebrow">TREADZ membership</p>
+          <h1>Your comfort profile, built for faster drops.</h1>
+          <p>
+            Sign in to save your wishlist, track orders, keep delivery details ready, and collect reward points on every TREADZ purchase.
+          </p>
+          <div class="account-hero-actions">
+            <a class="button button-primary" href="collection.html">Shop Latest Drop</a>
+            <a class="button button-secondary" href="my-orders.html">Track Order</a>
+          </div>
+        </div>
+        <aside class="account-hero-card">
+          <span>Member tier</span>
+          <strong>Velocity</strong>
+          <p>Early access, saved checkout, order tracking, and drop rewards.</p>
+        </aside>
+      </section>
+
+      <section class="account-dashboard-grid">
+        <article class="account-panel account-auth-panel">
+          <div class="section-heading">
+            <p class="eyebrow">Access</p>
+            <h2>Start as a member or continue quickly.</h2>
+          </div>
+
+          <div class="account-choice-row">
+            <button type="button" class="account-choice is-active" data-auth-choice="signup">Create Account</button>
+            <button type="button" class="account-choice" data-auth-choice="login">Log In</button>
+            <button type="button" class="account-choice" id="account-guest-checkout">Guest Checkout</button>
+          </div>
+
+          <div class="account-social-grid" id="account-social-grid">
+            <a class="account-social-button" data-provider="google" href="/auth/google/start">
+              <img src="assets/social-google.svg" alt="Google logo">
+              <span>
+                <strong>Continue with Google</strong>
+                <small>Fast sign in with your Google account</small>
+              </span>
+            </a>
+            <a class="account-social-button" data-provider="facebook" href="/auth/facebook/start">
+              <img src="assets/social-facebook.svg" alt="Facebook logo">
+              <span>
+                <strong>Continue with Facebook</strong>
+                <small>Use your Facebook profile to continue</small>
+              </span>
+            </a>
+            <a class="account-social-button" data-provider="github" href="/auth/github/start">
+              <img src="assets/social-github.svg" alt="GitHub logo">
+              <span>
+                <strong>Continue with GitHub</strong>
+                <small>Sign in using your GitHub account</small>
+              </span>
+            </a>
+          </div>
+          <p class="seller-status" id="account-social-status">Social sign-in becomes active once provider credentials are configured.</p>
+
+          <div class="account-divider">
+            <span>Or use TREADZ account details</span>
+          </div>
+
+          <div id="account-state" hidden>
+            <div class="account-state-card">
+              <p class="eyebrow">Signed In</p>
+              <h2 id="account-customer-name">Customer</h2>
+              <p id="account-customer-meta"></p>
+              <div class="account-state-metrics">
+                <div><span>Wishlist</span><strong id="account-state-wishlist">0</strong></div>
+                <div><span>Cart</span><strong id="account-state-cart">0</strong></div>
+                <div><span>Rewards</span><strong id="account-state-rewards">250</strong></div>
+              </div>
+              <div class="seller-form-actions">
+                <a class="button button-primary" href="my-orders.html">View My Orders</a>
+                <button class="button button-secondary" id="account-logout" type="button">Log Out</button>
+              </div>
+            </div>
+          </div>
+
+          <div id="account-auth-forms" data-choice="signup">
+            <form id="account-signup-form" class="seller-form account-form">
+              <input type="hidden" name="auth_mode" value="email">
+              <label class="seller-form-full">
+                Full Name
+                <input type="text" name="full_name" placeholder="Your full name" autocomplete="name" required>
+              </label>
+              <div class="seller-form-full account-mode-tabs">
+                <button type="button" class="account-mode-button is-active" data-auth-mode="email">Use Email</button>
+                <button type="button" class="account-mode-button" data-auth-mode="phone">Use Phone</button>
+              </div>
+              <label class="seller-form-full account-mode-email">
+                Email Address
+                <input type="email" name="email" placeholder="you@example.com" autocomplete="email">
+              </label>
+              <label class="seller-form-full account-mode-phone" hidden>
+                Phone Number
+                <input type="tel" name="phone" placeholder="+91 98765 43210" autocomplete="tel">
+              </label>
+              <label class="seller-form-full">
+                Password
+                <input type="password" name="password" placeholder="Minimum 6 characters" autocomplete="new-password" required>
+              </label>
+              <div class="seller-form-actions seller-form-full">
+                <button class="button button-primary" type="submit">Create Account</button>
+              </div>
+              <p class="seller-status seller-form-full" id="account-signup-status">Create a member profile with email or phone.</p>
+            </form>
+
+            <form id="account-login-form" class="seller-form account-form">
+              <input type="hidden" name="auth_mode" value="email">
+              <div class="seller-form-full account-mode-tabs">
+                <button type="button" class="account-mode-button is-active" data-login-mode="email">Login With Email</button>
+                <button type="button" class="account-mode-button" data-login-mode="phone">Login With Phone</button>
+              </div>
+              <label class="seller-form-full account-mode-email">
+                Email Address
+                <input type="email" name="email" placeholder="you@example.com" autocomplete="email">
+              </label>
+              <label class="seller-form-full account-mode-phone" hidden>
+                Phone Number
+                <input type="tel" name="phone" placeholder="+91 98765 43210" autocomplete="tel">
+              </label>
+              <label class="seller-form-full">
+                Password
+                <input type="password" name="password" placeholder="Enter your password" autocomplete="current-password" required>
+              </label>
+              <div class="seller-form-actions seller-form-full">
+                <button class="button button-primary" type="submit">Log In</button>
+              </div>
+              <p class="seller-status seller-form-full" id="account-login-status">Sign in to speed up checkout and order tracking.</p>
+            </form>
+          </div>
+        </article>
+
+        <aside class="account-panel account-summary-panel">
+          <div class="section-heading">
+            <p class="eyebrow">Member OS</p>
+            <h2>Everything useful, close to checkout.</h2>
+          </div>
+
+          <div class="account-stat-grid">
+            <article><span>Wishlist</span><strong id="account-wishlist-count">0</strong><p>Saved products</p></article>
+            <article><span>Cart</span><strong id="account-cart-count">0</strong><p>Items ready</p></article>
+            <article><span>Viewed</span><strong id="account-viewed-count">0</strong><p>Recent styles</p></article>
+            <article><span>Rewards</span><strong id="account-reward-points">250</strong><p>Drop points</p></article>
+          </div>
+
+          <div class="account-feature-grid">
+            <article><span>Orders</span><strong>Live tracking</strong><p>Follow shipment status from confirmation to delivery.</p></article>
+            <article><span>Wishlist</span><strong>Saved drops</strong><p>Keep favorite products ready for limited restocks.</p></article>
+            <article><span>Addresses</span><strong>Quick checkout</strong><p>Use browser autofill and member details for faster checkout.</p></article>
+            <article><span>Rewards</span><strong>Member points</strong><p>Demo rewards make the dashboard feel ready for loyalty campaigns.</p></article>
+          </div>
+
+          <div class="account-mini-panel">
+            <p class="eyebrow">Saved address</p>
+            <strong>Demo profile ready</strong>
+            <span>Mumbai, Maharashtra / UPI, Razorpay, COD enabled</span>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer premium-footer">
+      <div>
+        <img class="footer-logo" src="assets/wordmark-treadz-white.svg" alt="TREADZ logo">
+        <p>Premium slippers, slides, sandals, and casual footwear for modern movement.</p>
+      </div>
+      <div class="footer-links">
+        <a href="collection.html">Shop</a>
+        <a href="my-orders.html">Track Order</a>
+        <a href="checkout.html">Checkout</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <p class="footer-note">&copy; <span id="current-year"></span> TREADZ. All rights reserved.</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -3,85 +3,140 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>TREADZ Collection | Slippers and Styles</title>
+  <title>TREADZ Shop | Slides, Slippers, Sandals</title>
   <meta
     name="description"
-    content="Browse the TREADZ slipper collection with modern styles, active colorways, and a premium everyday footwear direction."
+    content="Shop TREADZ premium slides, flip flops, casual slippers, and sandals with live filters, search, wishlist, and fast checkout."
   >
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Kanit:wght@600;700;800&family=Outfit:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
   <link rel="stylesheet" href="styles.css">
 </head>
 <body data-page="collection">
-  <div class="site-shell">
-    <header class="site-header">
+  <div class="cursor-orb" aria-hidden="true"></div>
+  <div class="site-shell premium-shell">
+    <header class="site-header premium-header" data-header>
       <a class="brand-mark brand-text" href="index.html" aria-label="TREADZ home">
         <span>TREADZ</span>
       </a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Open navigation">Menu</button>
       <nav class="site-nav">
         <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="collection.html">Collection</a>
-        <a href="wholesale.html">Business</a>
-        <a href="contact.html">Contact</a>
-        <a class="nav-cta" href="catalogue.html">Catalogue</a>
+        <a href="collection.html">Shop</a>
+        <a href="account.html">Account</a>
+        <a href="my-orders.html">Track</a>
+        <a class="nav-cta" href="checkout.html">Checkout</a>
       </nav>
     </header>
 
     <main>
-      <section class="page-hero">
-        <p class="eyebrow">Product Collection</p>
-        <h1>Modern slipper designs for everyday comfort and retail impact.</h1>
-        <p>
-          The TREADZ collection brings together bold styling, active color direction,
-          and comfortable shapes for everyday wear.
-        </p>
-      </section>
-
-      <section class="content-section">
-        <div class="product-grid" id="featured-products"></div>
-      </section>
-
-      <section class="content-section asset-grid">
-        <article class="media-card tilt-card" data-tilt data-depth="12">
-          <img src="assets/images/collection-poster.jpg" alt="TREADZ collection poster with multiple footwear styles">
-        </article>
-        <article class="media-card tilt-card" data-tilt data-depth="12">
-          <img src="assets/images/retail-display-shelf.jpg" alt="Retail display shelf with TREADZ products">
-        </article>
-        <article class="media-card tilt-card" data-tilt data-depth="12">
-          <img src="assets/images/top-view-slide.jpg" alt="Top view of a TREADZ slide">
-        </article>
-      </section>
-
-      <section class="content-section split-showcase">
-        <div class="media-card media-card-large tilt-card" data-tilt data-depth="14">
-          <img src="assets/images/hero-floating-product.jpg" alt="TREADZ hero product in a floating product shot">
+      <section class="shop-hero section-theme" data-cursor-theme="launch">
+        <div>
+          <p class="eyebrow">TREADZ shop</p>
+          <h1 id="shop-category-title">Slides, slippers, and sandals with edge.</h1>
+          <p>
+            Filter the drop by price, color, size, category, and popularity. Save favorites, swap views, and move straight into checkout.
+          </p>
         </div>
-        <div class="showcase-copy">
-          <p class="eyebrow">Collection Focus</p>
-          <h2>Built to show variety, comfort, and modern appeal.</h2>
-          <ul class="request-list">
-            <li>Everyday essential styles</li>
-            <li>Comfort-led silhouettes</li>
-            <li>Sporty tread expression</li>
-            <li>Active seasonal colors</li>
-            <li>Family and retail market appeal</li>
-          </ul>
+        <div class="shop-hero-card">
+          <span>Products</span>
+          <strong id="shop-product-count">00</strong>
+          <p><span id="shop-result-count">0</span> styles available</p>
+        </div>
+      </section>
+
+      <section class="shop-layout">
+        <aside class="shop-sidebar">
+          <div class="shop-search-wrap">
+            <label for="shop-search">Search</label>
+            <input id="shop-search" type="search" placeholder="Search Aero, slide, sandal...">
+            <div class="search-suggestions" id="shop-suggestions"></div>
+          </div>
+
+          <div class="shop-filter-block">
+            <div class="catalogue-sidebar-head">
+              <p class="eyebrow">Advanced filters</p>
+              <button class="catalogue-clear-button" type="button" id="shop-clear-filters">Clear</button>
+            </div>
+            <div class="catalogue-filter-root" id="shop-filters"></div>
+            <label class="filter-field">
+              Category
+              <select id="shop-category-filter">
+                <option value="all">All categories</option>
+              </select>
+            </label>
+            <label class="filter-field">
+              Color
+              <select id="shop-color-filter">
+                <option value="all">All colors</option>
+              </select>
+            </label>
+            <label class="filter-field">
+              Size
+              <select id="shop-size-filter">
+                <option value="all">All sizes</option>
+              </select>
+            </label>
+            <label class="filter-field">
+              Price up to <span id="shop-price-value">Rs. 5,000</span>
+              <input id="shop-price-range" type="range" min="999" max="5000" step="100" value="5000">
+            </label>
+          </div>
+
+          <div class="catalogue-sidebar-promo">
+            <img src="assets/images/collection-poster.jpg" alt="TREADZ collection poster">
+            <div>
+              <span>Complete the look</span>
+              <strong>Pair limited slides with premium daily essentials.</strong>
+            </div>
+          </div>
+        </aside>
+
+        <div class="shop-results-shell">
+          <div class="catalogue-toolbar premium-toolbar">
+            <div>
+              <p class="catalogue-toolbar-title" id="shop-active-heading">All Products</p>
+              <p class="catalogue-toolbar-copy">Live search, hover swaps, wishlist, and quick add.</p>
+            </div>
+            <div class="catalogue-toolbar-actions">
+              <label class="catalogue-sort-label" for="shop-sort">Sort</label>
+              <select id="shop-sort" class="catalogue-sort-select">
+                <option value="featured">Popularity</option>
+                <option value="newest">Newest</option>
+                <option value="price-low">Price: Low To High</option>
+                <option value="price-high">Price: High To Low</option>
+                <option value="name">Name</option>
+              </select>
+              <div class="view-toggle" aria-label="Product view">
+                <button id="shop-view-grid" class="is-active" type="button" aria-label="Grid view">Grid</button>
+                <button id="shop-view-list" type="button" aria-label="List view">List</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="catalogue-product-grid premium-product-grid" id="featured-products"></div>
+          <div class="load-more-row">
+            <button class="button button-secondary" id="shop-load-more" type="button">Load More</button>
+          </div>
         </div>
       </section>
     </main>
 
-    <footer class="site-footer">
+    <footer class="site-footer premium-footer">
       <div>
         <img class="footer-logo" src="assets/wordmark-treadz-white.svg" alt="TREADZ logo">
-        <p>Modern slippers built for movement, comfort, and shelf appeal.</p>
+        <p>Premium footwear built for movement, comfort, and standout shelf appeal.</p>
       </div>
       <div class="footer-links">
-        <a href="about.html">About</a>
-        <a href="wholesale.html">Business</a>
-        <a href="contact.html">Contact</a>
-        <a href="catalogue.html">Catalogue</a>
+        <a href="index.html">Home</a>
+        <a href="account.html">Account</a>
+        <a href="my-orders.html">My Orders</a>
+        <a href="checkout.html">Checkout</a>
       </div>
       <p class="footer-note">&copy; <span id="current-year"></span> TREADZ. All rights reserved.</p>
     </footer>

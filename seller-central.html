@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TREADZ Seller Central | Commerce Admin</title>
+  <meta name="description" content="Shopify-style commerce management for TREADZ products, orders, customers, analytics, and store settings.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="seller-central">
+  <div class="admin-shell">
+    <aside class="admin-sidebar">
+      <div class="admin-brand">
+        <span class="admin-brand-mark">T</span>
+        <div>
+          <strong>TREADZ</strong>
+          <span>Seller Central</span>
+        </div>
+      </div>
+
+      <a class="admin-store-link" href="collection.html">Open Storefront</a>
+
+      <nav class="admin-nav">
+        <button class="admin-nav-link is-active" type="button" data-admin-target="overview">Overview</button>
+        <button class="admin-nav-link" type="button" data-admin-target="products">Products</button>
+        <button class="admin-nav-link" type="button" data-admin-target="orders">Orders</button>
+        <button class="admin-nav-link" type="button" data-admin-target="customers">Customers</button>
+        <button class="admin-nav-link" type="button" data-admin-target="analytics">Analytics</button>
+        <button class="admin-nav-link" type="button" data-admin-target="settings">Settings</button>
+      </nav>
+
+      <div class="admin-sidebar-note">
+        <p>Direct access only</p>
+        <span>Seller Central stays off the public storefront navigation.</span>
+      </div>
+    </aside>
+
+    <main class="admin-main">
+      <header class="admin-topbar">
+        <div>
+          <p class="eyebrow">Commerce Admin</p>
+          <h1 id="admin-store-title">TREADZ Commerce OS</h1>
+          <p id="admin-store-subtitle">Manage the brand storefront, product catalog, customer orders, and post-purchase operations.</p>
+        </div>
+        <div class="admin-topbar-actions">
+          <a class="button button-secondary" href="collection.html">View Store</a>
+          <a class="button button-primary" href="my-orders.html">Customer Tracking</a>
+        </div>
+      </header>
+
+      <section class="admin-view is-active" data-admin-view="overview">
+        <div class="admin-grid-four">
+          <article class="admin-metric-card">
+            <span>Products</span>
+            <strong id="metric-products">00</strong>
+          </article>
+          <article class="admin-metric-card">
+            <span>Orders</span>
+            <strong id="metric-orders">00</strong>
+          </article>
+          <article class="admin-metric-card">
+            <span>Customers</span>
+            <strong id="metric-customers">00</strong>
+          </article>
+          <article class="admin-metric-card">
+            <span>Revenue</span>
+            <strong id="metric-revenue">Rs. 0</strong>
+          </article>
+        </div>
+
+        <div class="admin-two-column">
+          <article class="admin-panel">
+            <div class="admin-panel-head">
+              <div>
+                <p class="eyebrow">Operations</p>
+                <h2>At-a-glance store health</h2>
+              </div>
+            </div>
+            <div class="admin-health-grid">
+              <div class="admin-health-card">
+                <span>Open Orders</span>
+                <strong id="metric-open-orders">00</strong>
+              </div>
+              <div class="admin-health-card">
+                <span>Low Stock SKUs</span>
+                <strong id="metric-low-stock">00</strong>
+              </div>
+            </div>
+            <div id="overview-low-stock" class="admin-list"></div>
+          </article>
+
+          <article class="admin-panel">
+            <div class="admin-panel-head">
+              <div>
+                <p class="eyebrow">Recent Orders</p>
+                <h2>Latest customer activity</h2>
+              </div>
+            </div>
+            <div id="overview-recent-orders" class="admin-list"></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="admin-view" data-admin-view="products">
+        <div class="admin-panel">
+          <div class="admin-panel-head">
+            <div>
+              <p class="eyebrow">Catalog Management</p>
+              <h2>Create, edit, and merchandise products</h2>
+              <p class="admin-panel-copy">A simpler, Shopify-style product editor for faster listing creation.</p>
+            </div>
+            <input class="admin-search" type="search" id="product-search" placeholder="Search products">
+          </div>
+
+          <form id="admin-product-form" class="admin-product-editor">
+            <input type="hidden" name="id">
+            <input type="hidden" name="existingImages" value="[]">
+            <input type="hidden" name="theme" value="midnight">
+
+            <div class="admin-editor-main">
+              <section class="admin-editor-card">
+                <div class="admin-card-head">
+                  <div>
+                    <p class="eyebrow">Basic Information</p>
+                    <h3>Title and story</h3>
+                  </div>
+                </div>
+                <div class="admin-form">
+                  <label class="admin-form-wide">
+                    Product Name
+                    <input type="text" name="name" required placeholder="TREADZ Aero Slide">
+                  </label>
+                  <label class="admin-form-wide">
+                    Product Line
+                    <input type="text" name="line" required placeholder="Performance Slides">
+                  </label>
+                  <label class="admin-form-wide">
+                    Description
+                    <textarea name="description" rows="5" required placeholder="Describe the comfort, grip, silhouette, and where the product fits in the collection."></textarea>
+                    <span class="admin-field-note"><span id="admin-description-count">0</span> characters</span>
+                  </label>
+                </div>
+              </section>
+
+              <section class="admin-editor-card">
+                <div class="admin-card-head">
+                  <div>
+                    <p class="eyebrow">Media</p>
+                    <h3>Product gallery</h3>
+                  </div>
+                </div>
+                <label class="admin-upload-box">
+                  <input type="file" name="imageFiles" accept="image/*" multiple>
+                  <strong>Upload product images</strong>
+                  <span>Add multiple images from your computer. The first image becomes the cover image.</span>
+                </label>
+                <div class="seller-gallery-preview" id="admin-product-gallery"></div>
+              </section>
+
+              <section class="admin-editor-card">
+                <div class="admin-card-head">
+                  <div>
+                    <p class="eyebrow">Pricing And Inventory</p>
+                    <h3>Sell-ready details</h3>
+                  </div>
+                </div>
+                <div class="admin-form admin-form-compact">
+                  <label>
+                    Price
+                    <input type="number" name="price" min="0" step="0.01" required placeholder="1999">
+                  </label>
+                  <label>
+                    Compare At
+                    <input type="number" name="compare_at_price" min="0" step="0.01" placeholder="2499">
+                  </label>
+                  <label>
+                    Stock
+                    <input type="number" name="stock" min="0" step="1" required placeholder="120">
+                  </label>
+                  <label>
+                    Badge
+                    <input type="text" name="badge" placeholder="Best Seller / New Drop">
+                  </label>
+                </div>
+              </section>
+
+              <section class="admin-editor-card">
+                <div class="admin-card-head">
+                  <div>
+                    <p class="eyebrow">Options</p>
+                    <h3>Colors and sizes</h3>
+                  </div>
+                </div>
+                <div class="admin-form">
+                  <label class="admin-form-wide">
+                    Colors
+                    <input type="text" name="colors" required placeholder="Navy, Orange, White">
+                    <span class="admin-field-note">Use comma separated values.</span>
+                  </label>
+                  <div class="admin-form-wide admin-chip-row" data-chip-target="colors">
+                    <button type="button" class="admin-chip-button" data-add-value="Black">Black</button>
+                    <button type="button" class="admin-chip-button" data-add-value="Navy">Navy</button>
+                    <button type="button" class="admin-chip-button" data-add-value="Orange">Orange</button>
+                    <button type="button" class="admin-chip-button" data-add-value="Grey">Grey</button>
+                    <button type="button" class="admin-chip-button" data-add-value="White">White</button>
+                    <button type="button" class="admin-chip-button" data-add-value="Olive">Olive</button>
+                  </div>
+                  <label class="admin-form-wide">
+                    Sizes
+                    <input type="text" name="sizes" required placeholder="6, 7, 8, 9, 10">
+                    <span class="admin-field-note">Use comma separated sizes.</span>
+                  </label>
+                  <div class="admin-form-wide admin-chip-row" data-chip-target="sizes">
+                    <button type="button" class="admin-chip-button" data-add-value="6">6</button>
+                    <button type="button" class="admin-chip-button" data-add-value="7">7</button>
+                    <button type="button" class="admin-chip-button" data-add-value="8">8</button>
+                    <button type="button" class="admin-chip-button" data-add-value="9">9</button>
+                    <button type="button" class="admin-chip-button" data-add-value="10">10</button>
+                    <button type="button" class="admin-chip-button" data-add-value="11">11</button>
+                  </div>
+                </div>
+              </section>
+            </div>
+
+            <aside class="admin-editor-side">
+              <section class="admin-editor-card">
+                <div class="admin-card-head">
+                  <div>
+                    <p class="eyebrow">Sales Channels</p>
+                    <h3>Where this product appears</h3>
+                  </div>
+                </div>
+                <fieldset class="seller-channel-group">
+                  <label><input type="checkbox" name="channels" value="Brand Site" checked> Brand Site</label>
+                  <label><input type="checkbox" name="channels" value="Amazon.in Ready"> Amazon.in Ready</label>
+                  <label><input type="checkbox" name="channels" value="Amazon.com Ready"> Amazon.com Ready</label>
+                </fieldset>
+              </section>
+
+              <section class="admin-editor-card">
+                <div class="admin-card-head">
+                  <div>
+                    <p class="eyebrow">Merchandising</p>
+                    <h3>Theme and storefront placement</h3>
+                  </div>
+                </div>
+                <div class="admin-theme-grid" id="admin-theme-grid">
+                  <button type="button" class="admin-theme-swatch is-active" data-theme="midnight"><span></span>Midnight</button>
+                  <button type="button" class="admin-theme-swatch" data-theme="cobalt"><span></span>Cobalt</button>
+                  <button type="button" class="admin-theme-swatch" data-theme="graphite"><span></span>Graphite</button>
+                  <button type="button" class="admin-theme-swatch" data-theme="sand"><span></span>Sand</button>
+                  <button type="button" class="admin-theme-swatch" data-theme="cloud"><span></span>Cloud</button>
+                  <button type="button" class="admin-theme-swatch" data-theme="ember"><span></span>Ember</button>
+                </div>
+                <label class="admin-checkbox admin-checkbox-stack">
+                  <input type="checkbox" name="featured">
+                  <span>
+                    <strong>Feature this product</strong>
+                    <small>Show it more prominently on the storefront.</small>
+                  </span>
+                </label>
+              </section>
+
+              <section class="admin-editor-card">
+                <div class="admin-card-head">
+                  <div>
+                    <p class="eyebrow">Live Preview</p>
+                    <h3>What the listing feels like</h3>
+                  </div>
+                </div>
+                <article class="admin-preview-card" id="admin-preview-card">
+                  <div class="admin-preview-media" id="admin-preview-media">
+                    <img id="admin-preview-image" alt="Product preview">
+                    <span id="admin-preview-placeholder">Product image preview</span>
+                  </div>
+                  <div class="admin-preview-copy">
+                    <div class="admin-card-topline">
+                      <span class="admin-pill" id="admin-preview-line">Product Line</span>
+                      <span class="admin-pill admin-pill-accent" id="admin-preview-badge">Badge</span>
+                    </div>
+                    <h3 id="admin-preview-name">Product Name</h3>
+                    <p id="admin-preview-description">Description preview will appear here as you type.</p>
+                    <div class="admin-card-meta">
+                      <span id="admin-preview-price">₹0</span>
+                      <span id="admin-preview-compare"></span>
+                      <span id="admin-preview-stock">0 in stock</span>
+                    </div>
+                  </div>
+                </article>
+              </section>
+
+              <section class="admin-editor-card">
+                <div class="admin-card-head">
+                  <div>
+                    <p class="eyebrow">Actions</p>
+                    <h3>Save changes</h3>
+                  </div>
+                </div>
+                <div class="seller-form-actions admin-actions-stack">
+                  <button class="button button-primary" type="submit">Save Product</button>
+                  <button class="button button-secondary" type="button" id="admin-product-reset">Reset</button>
+                </div>
+                <p class="seller-status" id="admin-product-status">Ready to create a live product.</p>
+              </section>
+            </aside>
+          </form>
+        </div>
+
+        <div class="admin-panel">
+          <div class="admin-panel-head">
+            <div>
+              <p class="eyebrow">All Products</p>
+              <h2>Listing management</h2>
+              <p class="admin-panel-copy" id="admin-products-summary">0 products in catalog</p>
+            </div>
+          </div>
+          <div class="admin-product-table-wrap">
+            <table class="admin-product-table">
+              <thead>
+                <tr>
+                  <th>Product</th>
+                  <th>Collection</th>
+                  <th>Price</th>
+                  <th>Stock</th>
+                  <th>Status</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="admin-products-list"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="admin-view" data-admin-view="orders">
+        <div class="admin-panel">
+          <div class="admin-panel-head">
+            <div>
+              <p class="eyebrow">Order Management</p>
+              <h2>Fulfillment, shipment, and tracking</h2>
+              <p class="admin-panel-copy">Use a faster order list on the left and manage the selected order on the right.</p>
+            </div>
+            <div class="admin-panel-controls">
+              <input class="admin-search" type="search" id="order-search" placeholder="Search order, customer, or email">
+              <select id="order-status-filter" class="admin-filter">
+                <option value="all">All statuses</option>
+                <option value="Order Confirmed">Order Confirmed</option>
+                <option value="Processing">Processing</option>
+                <option value="Packed">Packed</option>
+                <option value="Shipped">Shipped</option>
+                <option value="Out for Delivery">Out for Delivery</option>
+                <option value="Delivered">Delivered</option>
+              </select>
+            </div>
+          </div>
+          <div class="admin-orders-workspace">
+            <div id="admin-orders-list" class="admin-order-list"></div>
+            <div id="admin-order-detail" class="admin-order-detail-panel"></div>
+          </div>
+          <p class="seller-status" id="admin-orders-status">Tracking and fulfillment updates will appear here.</p>
+        </div>
+      </section>
+
+      <section class="admin-view" data-admin-view="customers">
+        <div class="admin-panel">
+          <div class="admin-panel-head">
+            <div>
+              <p class="eyebrow">Customer Management</p>
+              <h2>Customer activity and lifetime value</h2>
+            </div>
+            <input class="admin-search" type="search" id="customer-search" placeholder="Search customer or email">
+          </div>
+          <div id="admin-customers-list" class="admin-table-grid"></div>
+        </div>
+      </section>
+
+      <section class="admin-view" data-admin-view="analytics">
+        <div class="admin-grid-three">
+          <article class="admin-panel">
+            <div class="admin-panel-head">
+              <div>
+                <p class="eyebrow">Sales</p>
+                <h2>Top products</h2>
+              </div>
+            </div>
+            <div id="analytics-top-products" class="admin-list"></div>
+          </article>
+          <article class="admin-panel">
+            <div class="admin-panel-head">
+              <div>
+                <p class="eyebrow">Fulfillment</p>
+                <h2>Status breakdown</h2>
+              </div>
+            </div>
+            <div id="analytics-status-breakdown" class="admin-list"></div>
+          </article>
+          <article class="admin-panel">
+            <div class="admin-panel-head">
+              <div>
+                <p class="eyebrow">Store Signals</p>
+                <h2>Operational insights</h2>
+              </div>
+            </div>
+            <div id="analytics-insights" class="admin-list"></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="admin-view" data-admin-view="settings">
+        <div class="admin-panel">
+          <div class="admin-panel-head">
+            <div>
+              <p class="eyebrow">Store Settings</p>
+              <h2>Brand, support, and storefront messaging</h2>
+            </div>
+          </div>
+
+          <form id="admin-settings-form" class="admin-form">
+            <label>
+              Store Name
+              <input type="text" name="store_name" required>
+            </label>
+            <label>
+              Support Email
+              <input type="email" name="support_email" required>
+            </label>
+            <label>
+              Support Phone
+              <input type="text" name="support_phone" required>
+            </label>
+            <label>
+              Currency Code
+              <input type="text" name="currency_code" maxlength="3" required>
+            </label>
+            <label class="admin-form-wide">
+              Announcement Bar
+              <input type="text" name="announcement_bar">
+            </label>
+            <label class="admin-form-wide">
+              Shipping Message
+              <input type="text" name="shipping_message">
+            </label>
+            <label class="admin-form-wide">
+              Returns Message
+              <input type="text" name="returns_message">
+            </label>
+            <div class="admin-form-wide seller-form-actions">
+              <button class="button button-primary" type="submit">Save Settings</button>
+            </div>
+            <p class="seller-status admin-form-wide" id="admin-settings-status">Store settings ready to update.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>

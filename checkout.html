@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TREADZ Checkout | Secure Footwear Checkout</title>
+  <meta name="description" content="Complete your TREADZ order with coupon support, shipping calculator, Razorpay, UPI, cards, and COD options.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Kanit:wght@600;700;800&family=Outfit:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="checkout">
+  <div class="site-shell premium-shell">
+    <header class="site-header premium-header" data-header>
+      <a class="brand-mark brand-text" href="index.html" aria-label="TREADZ home"><span>TREADZ</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Open navigation">Menu</button>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="collection.html">Shop</a>
+        <a href="account.html">Account</a>
+        <a href="my-orders.html">Track</a>
+        <a class="nav-cta" href="collection.html">Continue Shopping</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="checkout-hero">
+        <p class="eyebrow">Secure checkout</p>
+        <h1>Fast checkout, premium order confidence.</h1>
+        <p>Apply coupons, calculate shipping, choose Razorpay, UPI, cards, or COD, and place a demo order through the TREADZ backend.</p>
+      </section>
+
+      <section class="checkout-layout premium-checkout-layout">
+        <article class="checkout-panel premium-checkout-panel">
+          <div class="section-heading">
+            <p class="eyebrow">Shipping Details</p>
+            <h2>Customer information</h2>
+          </div>
+          <form id="checkout-form" class="seller-form premium-form">
+            <label>
+              Full Name
+              <input type="text" name="customer_name" autocomplete="name" required>
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" autocomplete="email" required>
+            </label>
+            <label>
+              Phone
+              <input type="tel" name="phone" autocomplete="tel" required>
+            </label>
+            <label>
+              City
+              <input type="text" name="city" autocomplete="address-level2" required>
+            </label>
+            <label class="seller-form-full">
+              Address Line 1
+              <input type="text" name="address_line1" autocomplete="address-line1" required>
+            </label>
+            <label class="seller-form-full">
+              Address Line 2
+              <input type="text" name="address_line2" autocomplete="address-line2">
+            </label>
+            <label>
+              State
+              <input type="text" name="state" autocomplete="address-level1" required>
+            </label>
+            <label>
+              Postal Code
+              <input type="text" name="postal_code" autocomplete="postal-code" required>
+            </label>
+            <label class="seller-form-full">
+              Country
+              <input type="text" name="country" value="India" autocomplete="country-name" required>
+            </label>
+
+            <div class="seller-form-full checkout-tools">
+              <button class="button button-secondary" id="address-autofill" type="button">Autofill Demo Address</button>
+              <span>Address autofill is ready for browser saved profiles and demo testing.</span>
+            </div>
+
+            <fieldset class="seller-form-full payment-methods">
+              <legend>Payment method</legend>
+              <label><input type="radio" name="payment_method" value="Razorpay" checked> Razorpay / Cards</label>
+              <label><input type="radio" name="payment_method" value="UPI"> UPI</label>
+              <label><input type="radio" name="payment_method" value="COD"> Cash On Delivery</label>
+            </fieldset>
+
+            <div class="seller-form-actions seller-form-full">
+              <button class="button button-primary glow-button" type="submit">Place Order</button>
+              <a class="button button-secondary" href="collection.html">Back To Shop</a>
+            </div>
+            <p class="seller-status seller-form-full" id="checkout-status">Ready to place your order.</p>
+          </form>
+        </article>
+
+        <aside class="checkout-panel premium-summary-panel">
+          <div class="section-heading">
+            <p class="eyebrow">Order Summary</p>
+            <h2>Your cart</h2>
+          </div>
+          <div id="checkout-items" class="checkout-items"></div>
+
+          <form class="coupon-form" id="coupon-form">
+            <input type="text" name="coupon" placeholder="Coupon code: TREADZ10">
+            <button class="button button-secondary" type="submit">Apply</button>
+            <span id="coupon-status">Try TREADZ10 or FREESHIP.</span>
+          </form>
+
+          <form class="shipping-form" id="shipping-form">
+            <input type="text" name="postal_code" placeholder="Pincode">
+            <button class="button button-secondary" type="submit">Calculate</button>
+            <span id="shipping-status">Free shipping above Rs. 2,499.</span>
+          </form>
+
+          <div class="summary-lines">
+            <div><span>Subtotal</span><strong id="checkout-subtotal">Rs. 0</strong></div>
+            <div><span>Shipping</span><strong id="checkout-shipping">Rs. 0</strong></div>
+            <div><span>Discount</span><strong id="checkout-discount">Rs. 0</strong></div>
+            <div class="checkout-total"><span>Total</span><strong id="checkout-total">Rs. 0</strong></div>
+          </div>
+
+          <div class="checkout-trust-grid">
+            <span>Secure payments</span>
+            <span>UPI ready</span>
+            <span>COD option</span>
+            <span>Live order tracking</span>
+          </div>
+        </aside>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

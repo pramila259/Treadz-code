@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TREADZ Product | Premium Footwear</title>
+  <meta name="description" content="Explore TREADZ product details, gallery, variants, price, delivery estimate, reviews, wishlist, and related products.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Kanit:wght@600;700;800&family=Outfit:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="product">
+  <div class="cursor-orb" aria-hidden="true"></div>
+  <div class="site-shell premium-shell">
+    <header class="site-header premium-header" data-header>
+      <a class="brand-mark brand-text" href="index.html" aria-label="TREADZ home">
+        <span>TREADZ</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Open navigation">Menu</button>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="collection.html">Shop</a>
+        <a href="account.html">Account</a>
+        <a href="my-orders.html">Track</a>
+        <a class="nav-cta" href="checkout.html">Checkout</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="product-breadcrumb-row">
+        <a href="collection.html">Shop</a>
+        <span>/</span>
+        <span id="product-breadcrumb-line">TREADZ Collection</span>
+      </section>
+
+      <section class="product-pdp-layout premium-pdp">
+        <article class="product-media-column">
+          <div class="product-media-shell premium-media-shell">
+            <div class="product-thumb-rail" id="product-thumb-grid"></div>
+            <div class="product-stage-visual zoom-stage">
+              <div class="product-badge-row" id="product-badge-row"></div>
+              <button class="wishlist-button" id="product-wishlist" type="button" aria-pressed="false">Wishlist</button>
+              <img id="product-main-image" src="assets/images/hero-floating-product.jpg" alt="TREADZ product">
+            </div>
+          </div>
+          <div class="product-spin-viewer">
+            <span>360 preview</span>
+            <div class="spin-track"><span></span></div>
+          </div>
+        </article>
+
+        <aside class="product-info-column">
+          <div class="product-info-stack">
+            <p class="product-line-label" id="product-detail-line">Product Line</p>
+            <h1 id="product-detail-name">Product Name</h1>
+            <p class="product-subcopy" id="product-detail-subtitle">Performance slide / everyday comfort</p>
+
+            <div class="rating-row" id="product-rating-row">
+              <strong>4.9</strong>
+              <span>Based on premium demo reviews</span>
+            </div>
+
+            <div class="product-price-stack">
+              <strong id="product-detail-price">Rs. 0</strong>
+              <span id="product-detail-compare"></span>
+            </div>
+
+            <p class="product-status-copy" id="product-page-status">Choose your size and color to unlock the final price.</p>
+
+            <div class="product-buy-card premium-buy-card">
+              <div class="product-meta-list">
+                <div>
+                  <span>Colorway</span>
+                  <strong id="product-detail-colors">Multiple colors</strong>
+                </div>
+                <div>
+                  <span>Availability</span>
+                  <strong id="product-detail-stock">In stock</strong>
+                </div>
+              </div>
+
+              <form id="product-purchase-form" class="product-purchase-form-v2">
+                <input type="hidden" name="size" value="">
+                <input type="hidden" name="color" value="">
+
+                <div class="product-size-head">
+                  <label>Select Color</label>
+                  <span id="product-selected-color">Choose one</span>
+                </div>
+                <div class="product-color-grid" id="product-color-grid"></div>
+
+                <div class="product-size-head">
+                  <label for="product-quantity-input">Select Size</label>
+                  <span id="product-selected-size">Choose one</span>
+                </div>
+                <div class="product-size-grid" id="product-size-grid"></div>
+
+                <div class="product-quantity-row">
+                  <label for="product-quantity-input">Quantity</label>
+                  <input id="product-quantity-input" type="number" name="quantity" min="1" value="1">
+                </div>
+
+                <div class="product-buy-actions-v2">
+                  <button class="button button-primary" id="product-add-cart" type="submit">Add To Cart</button>
+                  <button class="button button-secondary glow-button" id="product-buy-now" type="button">Buy Now</button>
+                </div>
+              </form>
+
+              <div class="product-service-strip">
+                <div>
+                  <strong>Delivery Estimate</strong>
+                  <p id="product-delivery-copy">Enter checkout details for a precise delivery estimate.</p>
+                </div>
+                <div>
+                  <strong>Payment</strong>
+                  <p>Razorpay, UPI, cards, and COD supported in checkout.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-detail-accordion premium-accordion">
+              <article class="product-detail-panel is-open">
+                <button type="button" data-accordion>Product Details</button>
+                <p id="product-detail-description">Description preview.</p>
+              </article>
+              <article class="product-detail-panel">
+                <button type="button" data-accordion>Why You Will Like It</button>
+                <ul class="product-bullet-list" id="product-spec-list"></ul>
+              </article>
+              <article class="product-detail-panel">
+                <button type="button" data-accordion>Brand Notes</button>
+                <p id="product-detail-story">Built for movement, comfort, and premium everyday wear.</p>
+              </article>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="premium-section product-feature-section">
+        <div class="section-heading">
+          <p class="eyebrow">Product Highlights</p>
+          <h2>Every buyer signal, above the fold.</h2>
+        </div>
+        <div class="product-feature-grid" id="product-feature-grid"></div>
+      </section>
+
+      <section class="premium-section reviews-section">
+        <div class="section-heading section-heading-row">
+          <div>
+            <p class="eyebrow">Reviews</p>
+            <h2>Ratings from the TREADZ demo community.</h2>
+          </div>
+        </div>
+        <div class="reviews-layout">
+          <div class="review-list" id="product-review-list"></div>
+          <form class="review-form" id="product-review-form">
+            <label>
+              Your name
+              <input type="text" name="name" placeholder="Name" required>
+            </label>
+            <label>
+              Rating
+              <select name="rating">
+                <option value="5">5 stars</option>
+                <option value="4">4 stars</option>
+                <option value="3">3 stars</option>
+              </select>
+            </label>
+            <label>
+              Review
+              <textarea name="review" rows="4" placeholder="How did it feel?" required></textarea>
+            </label>
+            <button class="button button-primary" type="submit">Add Review</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="premium-section">
+        <div class="section-heading">
+          <p class="eyebrow">Complete The Look</p>
+          <h2>AI-style recommendations for your current pair.</h2>
+        </div>
+        <div class="premium-carousel" id="complete-look-grid"></div>
+      </section>
+
+      <section class="premium-section">
+        <div class="section-heading">
+          <p class="eyebrow">Related Products</p>
+          <h2>More styles from the TREADZ range.</h2>
+        </div>
+        <div class="catalogue-product-grid catalogue-product-grid-related" id="product-related-grid"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer premium-footer">
+      <div>
+        <img class="footer-logo" src="assets/wordmark-treadz-white.svg" alt="TREADZ logo">
+        <p>Premium slippers built for movement, comfort, and modern style.</p>
+      </div>
+      <div class="footer-links">
+        <a href="collection.html">Shop</a>
+        <a href="account.html">Account</a>
+        <a href="my-orders.html">My Orders</a>
+        <a href="checkout.html">Checkout</a>
+      </div>
+      <p class="footer-note">&copy; <span id="current-year"></span> TREADZ. All rights reserved.</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

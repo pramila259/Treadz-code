@@ -3,37 +3,29 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>TREADZ | Modern Slippers for Comfort and Style</title>
+  <title>TREADZ | Step Into Comfort</title>
   <meta
     name="description"
-    content="TREADZ makes modern slippers with bold style, all-day comfort, sporty grip, and a strong visual identity for modern footwear markets."
+    content="TREADZ is a premium footwear brand for slides, slippers, sandals, and casual footwear built around comfort, grip, and futuristic style."
   >
-  <meta
-    name="keywords"
-    content="TREADZ slippers, slipper brand, modern slippers, comfortable slippers, sporty slippers India, lifestyle footwear"
-  >
+  <meta name="keywords" content="TREADZ, slides, slippers, sandals, casual footwear, premium footwear, Gen Z footwear">
   <meta name="author" content="TREADZ">
   <meta name="robots" content="index, follow">
-  <meta property="og:title" content="TREADZ | Modern Slippers for Comfort and Style">
+  <meta property="og:title" content="TREADZ | Step Into Comfort">
   <meta
     property="og:description"
-    content="Discover bold, modern slippers from TREADZ with sporty styling, everyday comfort, and retail-ready collections."
+    content="Premium slides, slippers, and sandals designed for all-day comfort, waterproof grip, and high-conversion style."
   >
   <meta property="og:type" content="website">
-  <meta property="og:image" content="assets/logo-treadz.svg">
+  <meta property="og:image" content="assets/images/hero-launch-slide.jpg">
   <meta property="og:url" content="https://www.treadz.in/">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="TREADZ Slippers">
-  <meta
-    name="twitter:description"
-    content="Modern slipper collections built for comfort, grip, and standout shelf presence."
-  >
   <link rel="canonical" href="https://www.treadz.in/">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;700;800&family=Outfit:wght@300;400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Kanit:wght@600;700;800&family=Outfit:wght@300;400;500;600;700;800&display=swap"
     rel="stylesheet"
   >
   <link rel="stylesheet" href="styles.css">
@@ -44,234 +36,235 @@
       "name": "TREADZ",
       "url": "https://www.treadz.in/",
       "logo": "https://www.treadz.in/assets/logo-treadz.svg",
-      "description": "TREADZ is a slipper brand focused on bold design, everyday comfort, and a strong modern retail presence."
+      "sameAs": ["https://www.instagram.com/", "https://www.youtube.com/"],
+      "description": "Premium slides, slippers, sandals, and casual footwear built for modern comfort."
     }
   </script>
 </head>
 <body data-page="home">
+  <div class="splash-loader" aria-hidden="true">
+    <span>TREADZ</span>
+  </div>
   <div class="cursor-orb" aria-hidden="true"></div>
-  <div class="site-shell">
-    <header class="site-header">
+  <div class="site-shell premium-shell">
+    <header class="site-header premium-header" data-header>
       <a class="brand-mark brand-text" href="index.html" aria-label="TREADZ home">
         <span>TREADZ</span>
       </a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Open navigation">Menu</button>
       <nav class="site-nav">
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="collection.html">Collection</a>
-        <a href="wholesale.html">Business</a>
-        <a href="contact.html">Contact</a>
-        <a class="nav-cta" href="catalogue.html">Catalogue</a>
+        <a href="collection.html">Shop</a>
+        <a href="collection.html?category=Slides">Men</a>
+        <a href="collection.html?category=Premium Sandals">Women</a>
+        <a href="product.html?id=default-aero-slide">Drop</a>
+        <a href="account.html">Account</a>
+        <a href="my-orders.html">Track</a>
+        <a class="nav-cta" href="collection.html">Explore</a>
       </nav>
     </header>
 
     <main>
-      <section class="flagship-hero hero-v2 section-theme" data-cursor-theme="launch" aria-labelledby="hero-title">
-        <div class="hero-copy hero-copy-v2">
-          <p class="eyebrow reveal">Built for the move</p>
-          <h1 id="hero-title" class="hero-lines">
-            <span class="reveal">Grip-led footwear</span>
-            <span class="reveal">with flagship energy.</span>
-          </h1>
-          <p class="hero-text reveal">
-            TREADZ blends traction, comfort, and visual force into a sharper everyday footwear identity.
-            The brand is built to feel bold, current, and instantly recognizable across retail, lifestyle, and trade.
-          </p>
-          <div class="hero-actions reveal">
-            <a class="button button-primary magnetic" href="collection.html">Explore Collection</a>
-            <a class="button button-secondary magnetic" href="catalogue.html">Open Catalogue</a>
-          </div>
-          <ul class="hero-metrics hero-metrics-v2 reveal">
-            <li><strong>06</strong><span>Signature styles</span></li>
-            <li><strong>Grip</strong><span>Performance-led sole story</span></li>
-            <li><strong>Daily</strong><span>Comfort with attitude</span></li>
-          </ul>
+      <section class="lux-hero section-theme" data-cursor-theme="launch" aria-labelledby="hero-title">
+        <div class="hero-bg">
+          <video class="hero-bg-video" autoplay muted loop playsinline poster="assets/hero-video-poster.svg">
+            <source src="assets/treadz-hero-video.mp4" type="video/mp4">
+          </video>
+          <img class="hero-bg-fallback" src="assets/images/hero-launch-slide.jpg" alt="TREADZ launch footwear campaign">
         </div>
 
-        <div class="hero-stage tilt-card" data-tilt data-depth="12">
-          <div class="hero-stage-frame" data-parallax>
-            <div class="hero-stage-glow hero-stage-glow-left"></div>
-            <div class="hero-stage-glow hero-stage-glow-right"></div>
-            <div class="hero-stage-grid"></div>
-            <video
-              class="hero-video hero-stage-video"
-              autoplay
-              muted
-              loop
-              playsinline
-              poster="assets/hero-video-poster.svg"
-            >
-              <source src="assets/treadz-hero-video.mp4" type="video/mp4">
-            </video>
-            <div class="hero-stage-overlay"></div>
-            <img
-              class="hero-product-floating"
-              src="assets/images/hero-floating-product.jpg"
-              alt="TREADZ hero product floating above the launch stage"
-            >
-            <img
-              class="hero-mark-floating"
-              src="assets/images/brand-mark-round.png"
-              alt="TREADZ round emblem"
-            >
-            <div class="hero-stage-copy">
-              <span class="panel-label">Launch film</span>
-              <strong>Movement, traction, and everyday confidence.</strong>
-            </div>
+        <div class="lux-hero-content">
+          <p class="eyebrow reveal">Future comfort system</p>
+          <h1 id="hero-title" class="lux-hero-title">
+            <span class="reveal">STEP INTO COMFORT</span>
+            <span class="reveal">TREAD DIFFERENT</span>
+          </h1>
+          <p class="lux-hero-copy reveal">
+            Slides, slippers, and sandals engineered for soft impact, waterproof movement, and a sharper street-luxury profile.
+          </p>
+          <div class="hero-actions reveal">
+            <a class="button button-primary magnetic" href="collection.html?category=Slides">Shop Men</a>
+            <a class="button button-secondary magnetic" href="collection.html?category=Premium Sandals">Shop Women</a>
+            <a class="button button-ghost magnetic" href="#featured-drop">Explore Collection</a>
           </div>
+        </div>
+
+        <div class="floating-product-stack reveal" aria-label="Featured TREADZ product cards">
+          <a class="floating-product-card tilt-card" data-tilt data-depth="14" href="product.html?id=default-aero-slide">
+            <img src="assets/images/hero-floating-product.jpg" alt="TREADZ Aero Slide product">
+            <span>Limited Edition</span>
+            <strong>Aero Slide</strong>
+          </a>
+          <a class="floating-product-card floating-product-card-alt tilt-card" data-tilt data-depth="10" href="product.html?id=default-orbit-flip">
+            <img src="assets/images/top-view-slide.jpg" alt="TREADZ Orbit Flip Flop product">
+            <span>Bestseller</span>
+            <strong>Orbit Flip</strong>
+          </a>
+        </div>
+
+        <div class="hero-scroll-hint" aria-hidden="true">
+          <span></span>
+          <p>Scroll</p>
         </div>
       </section>
 
       <section class="marquee-section section-theme" data-cursor-theme="launch" aria-label="Brand highlights">
         <div class="marquee-track">
-          <span>Motion-first</span>
-          <span>Grip expression</span>
-          <span>Retail theatre</span>
-          <span>Bold comfort</span>
-          <span>Motion-first</span>
-          <span>Grip expression</span>
-          <span>Retail theatre</span>
-          <span>Bold comfort</span>
+          <span>Ultra comfort</span>
+          <span>Waterproof</span>
+          <span>Anti-slip grip</span>
+          <span>Lightweight</span>
+          <span>Limited drops</span>
+          <span>Ultra comfort</span>
+          <span>Waterproof</span>
+          <span>Anti-slip grip</span>
         </div>
       </section>
 
-      <section class="content-section launch-grid section-theme" data-cursor-theme="launch">
-        <div class="launch-grid-copy reveal">
-          <p class="eyebrow">Launch Visuals</p>
-          <h2>Campaign-led imagery, arranged with more control.</h2>
+      <section class="premium-section category-strip" aria-labelledby="category-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Shop by category</p>
+          <h2 id="category-title">Four clean lanes. One sharper step.</h2>
+        </div>
+        <div class="category-grid">
+          <a class="category-card reveal" href="collection.html?category=Slides">
+            <img src="assets/images/hero-floating-product.jpg" alt="TREADZ Slides">
+            <span>01</span>
+            <strong>Slides</strong>
+          </a>
+          <a class="category-card reveal" href="collection.html?category=Flip Flops">
+            <img src="assets/images/top-view-slide.jpg" alt="TREADZ Flip Flops">
+            <span>02</span>
+            <strong>Flip Flops</strong>
+          </a>
+          <a class="category-card reveal" href="collection.html?category=Casual Slippers">
+            <img src="assets/images/lifestyle-living-room.jpg" alt="TREADZ Casual Slippers">
+            <span>03</span>
+            <strong>Casual Slippers</strong>
+          </a>
+          <a class="category-card reveal" href="collection.html?category=Premium Sandals">
+            <img src="assets/images/collection-poster.jpg" alt="TREADZ Premium Sandals">
+            <span>04</span>
+            <strong>Premium Sandals</strong>
+          </a>
+        </div>
+      </section>
+
+      <section id="featured-drop" class="premium-section product-showcase" aria-labelledby="trending-title">
+        <div class="section-heading section-heading-row reveal">
+          <div>
+            <p class="eyebrow">Trending now</p>
+            <h2 id="trending-title">Drop-ready styles with flagship energy.</h2>
+          </div>
+          <a class="button button-secondary" href="collection.html">Shop All</a>
+        </div>
+        <div class="premium-carousel" id="home-trending-products" aria-label="Trending TREADZ products"></div>
+      </section>
+
+      <section class="premium-section storytelling-band section-theme" data-cursor-theme="comfort">
+        <div class="storytelling-copy reveal">
+          <p class="eyebrow">Interactive story</p>
+          <h2>Soft impact. Harder style signal.</h2>
           <p>
-            The launch world should feel staged and deliberate, with a hero campaign frame supported by a tighter editorial poster layout.
+            Every TREADZ pair is framed around cushioned response, water-ready materials, and a tread pattern designed to look as intentional as it feels.
           </p>
+          <div class="storytelling-stats">
+            <div><strong>220g</strong><span>Feather feel</span></div>
+            <div><strong>24h</strong><span>Drop countdown</span></div>
+            <div><strong>360</strong><span>Product preview</span></div>
+          </div>
         </div>
-        <div class="launch-grid-media">
-          <article class="media-card media-card-launch tilt-card reveal" data-tilt data-depth="14">
-            <img src="assets/images/hero-launch-slide.jpg" alt="TREADZ launch campaign showing the flagship grip slide">
-          </article>
-          <article class="media-card media-card-poster tilt-card reveal" data-tilt data-depth="14">
-            <img src="assets/images/collection-poster.jpg" alt="TREADZ collection poster showing multiple footwear styles">
-          </article>
+        <div class="storytelling-media tilt-card reveal" data-tilt data-depth="12">
+          <img src="assets/images/hero-launch-slide.jpg" alt="TREADZ cinematic product showcase">
+          <div class="countdown-card" data-countdown>
+            <span>Next drop closes in</span>
+            <strong id="drop-countdown">24:00:00</strong>
+          </div>
         </div>
       </section>
 
-      <section class="content-section story-pinned section-theme" data-cursor-theme="comfort" aria-labelledby="story-title">
+      <section class="premium-section why-section" aria-labelledby="why-title">
         <div class="section-heading reveal">
-          <p class="eyebrow">Signature Story</p>
-          <h2 id="story-title">A homepage that moves like the product it represents.</h2>
-          <p>TREADZ works best when the footwear feels like the center of gravity and the rest of the page responds to it.</p>
+          <p class="eyebrow">Why TREADZ?</p>
+          <h2 id="why-title">Every detail has a job.</h2>
         </div>
-        <div class="story-pinned-layout">
-          <div class="story-stage">
-            <div class="story-stage-sticky tilt-card" data-tilt data-depth="10">
-              <div class="story-stage-shell">
-                <img class="story-asset is-active" data-story-image="0" src="assets/images/top-view-slide.jpg" alt="Top view of a TREADZ slide product">
-                <img class="story-asset" data-story-image="1" src="assets/images/hero-floating-product.jpg" alt="Floating TREADZ footwear product">
-                <img class="story-asset" data-story-image="2" src="assets/images/retail-display-shelf.jpg" alt="Retail display shelf with TREADZ collection">
-                <img class="story-asset" data-story-image="3" src="assets/images/warehouse-dispatch-floor.jpg" alt="TREADZ warehouse dispatch floor">
-                <div class="story-stage-badge">
-                  <span class="panel-label">Story mode</span>
-                  <strong data-story-label>Comfort sculpted for everyday wear.</strong>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="story-steps">
-            <article class="story-step is-active reveal" data-story-step="0" data-story-text="Comfort sculpted for everyday wear.">
-              <span class="story-index">01</span>
-              <h3>Comfort with shape and presence.</h3>
-              <p>Instead of soft basics, TREADZ gives daily footwear a stronger silhouette and more designed step feel.</p>
-            </article>
-            <article class="story-step reveal" data-story-step="1" data-story-text="Grip is treated like a visible brand signature.">
-              <span class="story-index">02</span>
-              <h3>Grip becomes a visual signature.</h3>
-              <p>The tread story is not hidden. It becomes part of the brand identity, the product stance, and the launch language.</p>
-            </article>
-            <article class="story-step reveal" data-story-step="2" data-story-text="Retail presentation should feel warm, sharp, and product-led.">
-              <span class="story-index">03</span>
-              <h3>Retail gets a stronger point of view.</h3>
-              <p>Displays, posters, and shelves should feel intentional, premium, and easy to remember from a distance.</p>
-            </article>
-            <article class="story-step reveal" data-story-step="3" data-story-text="Scale and dispatch reinforce the strength behind the name.">
-              <span class="story-index">04</span>
-              <h3>Trade confidence supports the brand promise.</h3>
-              <p>Warehousing, dispatch, and operating scale add weight behind the visual story and reinforce business confidence around the brand.</p>
-            </article>
-          </div>
+        <div class="why-grid">
+          <article class="why-card reveal"><span>UC</span><h3>Ultra Comfort</h3><p>Soft landing foam and a daily-wear footbed profile.</p></article>
+          <article class="why-card reveal"><span>LW</span><h3>Lightweight</h3><p>Flexible construction that keeps the step quick.</p></article>
+          <article class="why-card reveal"><span>WP</span><h3>Waterproof</h3><p>Easy-clean materials for poolsides, streets, and monsoon days.</p></article>
+          <article class="why-card reveal"><span>TD</span><h3>Trendy Design</h3><p>Minimal silhouettes, sharp colorways, and clean branding.</p></article>
+          <article class="why-card reveal"><span>AS</span><h3>Anti-Slip Grip</h3><p>Visible tread geometry for confident movement.</p></article>
         </div>
       </section>
 
-      <section class="content-section worlds-v2 section-theme" data-cursor-theme="retail" aria-labelledby="worlds-title">
+      <section class="premium-section social-proof" aria-labelledby="reviews-title">
         <div class="section-heading reveal">
-          <p class="eyebrow">Brand Worlds</p>
-          <h2 id="worlds-title">Each world pushes TREADZ from product into atmosphere.</h2>
-          <p>Instead of a flat brochure feel, the brand moves across launch, lifestyle, retail, and trade environments.</p>
+          <p class="eyebrow">Customer pulse</p>
+          <h2 id="reviews-title">Comfort that earns repeat steps.</h2>
         </div>
-        <div class="worlds-grid">
-          <article class="media-card world-card world-card-large tilt-card reveal" data-tilt data-depth="16">
-            <img src="assets/images/lifestyle-living-room.jpg" alt="Lifestyle scene featuring TREADZ footwear in a modern home">
-            <div class="world-card-copy">
-              <span class="panel-label">Lifestyle</span>
-              <h3>Comfort placed in a modern daily world.</h3>
-            </div>
-          </article>
-          <article class="media-card world-card tilt-card reveal" data-tilt data-depth="12">
-            <img src="assets/images/showroom-reception.jpg" alt="TREADZ showroom reception and customer service area">
-            <div class="world-card-copy">
-              <span class="panel-label">Showroom</span>
-              <h3>Sharper brand presence at first contact.</h3>
-            </div>
-          </article>
-          <article class="media-card world-card tilt-card reveal" data-tilt data-depth="12">
-            <img src="assets/images/design-team-studio.jpg" alt="TREADZ design studio team working around footwear materials">
-            <div class="world-card-copy">
-              <span class="panel-label">Studio</span>
-              <h3>Design language with material confidence.</h3>
-            </div>
-          </article>
-          <article class="media-card world-card tilt-card reveal" data-tilt data-depth="12">
-            <img src="assets/images/retail-display-shelf.jpg" alt="Retail display shelf with TREADZ products">
-            <div class="world-card-copy">
-              <span class="panel-label">Retail</span>
-              <h3>Product layouts that feel warmer and more premium.</h3>
-            </div>
-          </article>
-          <article class="media-card world-card tilt-card reveal" data-tilt data-depth="12">
-            <img src="assets/images/warehouse-bulk-operations.jpg" alt="Bulk TREADZ warehouse operations">
-            <div class="world-card-copy">
-              <span class="panel-label">Trade</span>
-              <h3>Operational scale backing the visual promise.</h3>
-            </div>
-          </article>
+        <div class="testimonial-grid">
+          <article class="testimonial-card reveal"><span>5.0</span><p>"Feels like a sneaker brand made a slipper. Clean, soft, and very easy to style."</p><strong>Riya M.</strong></article>
+          <article class="testimonial-card reveal"><span>4.9</span><p>"The grip is the first thing you notice. The second is how premium the finish looks."</p><strong>Arjun S.</strong></article>
+          <article class="testimonial-card reveal"><span>5.0</span><p>"Bought one pair for travel and now it is my daily pair. The orange accent is perfect."</p><strong>Neel K.</strong></article>
         </div>
       </section>
 
-      <section class="content-section contrast-section section-theme" data-cursor-theme="launch">
-        <div class="contrast-card tilt-card reveal" data-tilt data-depth="10">
-          <div class="contrast-copy">
-            <p class="eyebrow">Brand Mark</p>
-            <h2>Built to feel fast even before the product moves.</h2>
-            <p>
-              The TREADZ visual system works through sharp white forms, deep navy surfaces, and high-voltage orange accents.
-              That contrast should appear in every launch frame, retail touchpoint, and digital interaction.
-            </p>
+      <section class="premium-section instagram-section" aria-labelledby="gallery-title">
+        <div class="section-heading section-heading-row reveal">
+          <div>
+            <p class="eyebrow">@treadz.in</p>
+            <h2 id="gallery-title">Styled for the feed, built for the day.</h2>
           </div>
-          <div class="contrast-mark">
-            <img src="assets/images/brand-mark-round.png" alt="Round TREADZ emblem mark">
-          </div>
+          <a class="button button-secondary" href="collection.html">Complete The Look</a>
         </div>
+        <div class="insta-grid">
+          <img class="reveal" src="assets/images/lifestyle-living-room.jpg" alt="TREADZ lifestyle look">
+          <img class="reveal" src="assets/images/retail-display-shelf.jpg" alt="TREADZ retail display">
+          <img class="reveal" src="assets/images/top-view-slide.jpg" alt="TREADZ product detail">
+          <img class="reveal" src="assets/images/showroom-reception.jpg" alt="TREADZ showroom">
+          <img class="reveal" src="assets/images/design-team-studio.jpg" alt="TREADZ design studio">
+        </div>
+      </section>
+
+      <section class="newsletter-panel reveal" aria-labelledby="newsletter-title">
+        <div>
+          <p class="eyebrow">Members first</p>
+          <h2 id="newsletter-title">Get early access to limited drops.</h2>
+          <p>Join the TREADZ list for launch alerts, reward points, and styling edits.</p>
+        </div>
+        <form class="newsletter-form" id="newsletter-form">
+          <input type="email" name="email" placeholder="Email address" required>
+          <button class="button button-primary" type="submit">Join Drop List</button>
+          <span id="newsletter-status">No spam. Just better steps.</span>
+        </form>
       </section>
     </main>
 
-    <footer class="site-footer">
+    <footer class="site-footer premium-footer">
       <div>
         <img class="footer-logo" src="assets/wordmark-treadz-white.svg" alt="TREADZ logo">
-        <p>Modern slippers built for movement, comfort, and shelf appeal.</p>
+        <p>Premium slippers, slides, sandals, and casual footwear for modern movement.</p>
+        <div class="social-row" aria-label="Social links">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="YouTube">YT</a>
+          <a href="#" aria-label="X">X</a>
+        </div>
       </div>
       <div class="footer-links">
-        <a href="about.html">About</a>
-        <a href="collection.html">Collection</a>
-        <a href="wholesale.html">Business</a>
-        <a href="contact.html">Contact</a>
+        <a href="collection.html">Shop</a>
+        <a href="account.html">Account</a>
+        <a href="my-orders.html">Track Order</a>
+      </div>
+      <div class="footer-links">
+        <a href="#">Shipping</a>
+        <a href="#">Returns</a>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </div>
+      <div class="payment-row" aria-label="Payment methods">
+        <span>UPI</span>
+        <span>Razorpay</span>
+        <span>COD</span>
+        <span>Cards</span>
       </div>
       <p class="footer-note">&copy; <span id="current-year"></span> TREADZ. All rights reserved.</p>
     </footer>

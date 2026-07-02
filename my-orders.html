@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TREADZ My Orders | Track Purchases</title>
+  <meta name="description" content="Check order status, seller updates, and tracking details for your TREADZ purchases.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="my-orders">
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand-mark brand-text" href="index.html" aria-label="TREADZ home"><span>TREADZ</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Open navigation">Menu</button>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="collection.html">Shop</a>
+        <a href="checkout.html">Checkout</a>
+        <a class="nav-cta" href="collection.html">Shop More</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <p class="eyebrow">My Orders</p>
+        <h1>Track order status and shipment progress.</h1>
+        <p>Enter your email or order ID to view order updates, shipped status, and the tracking link uploaded by the seller.</p>
+      </section>
+
+      <section class="checkout-layout">
+        <article class="checkout-panel">
+          <div class="section-heading">
+            <p class="eyebrow">Order Lookup</p>
+            <h2>Find your purchase</h2>
+          </div>
+          <form id="orders-search-form" class="seller-form">
+            <label>
+              Email
+              <input type="email" name="email" placeholder="you@example.com">
+            </label>
+            <label>
+              Order ID
+              <input type="text" name="orderId" placeholder="TRD-...">
+            </label>
+            <div class="seller-form-actions seller-form-full">
+              <button class="button button-primary" type="submit">Find Orders</button>
+              <button class="button button-secondary" type="button" id="orders-search-reset">Reset</button>
+            </div>
+            <p class="seller-status seller-form-full" id="orders-search-status">Search by email, order ID, or both.</p>
+          </form>
+        </article>
+
+        <aside class="checkout-panel">
+          <div class="section-heading">
+            <p class="eyebrow">Customer Timeline</p>
+            <h2>What you will see</h2>
+          </div>
+          <ul class="request-list">
+            <li>Order confirmation</li>
+            <li>Current fulfillment status</li>
+            <li>Tracking number and courier</li>
+            <li>Direct shipment tracking link</li>
+          </ul>
+        </aside>
+      </section>
+
+      <section class="content-section">
+        <div id="orders-results" class="orders-results"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

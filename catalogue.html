@@ -54,41 +54,72 @@
     </header>
 
     <main>
-      <section class="catalogue-hero">
-        <div>
+      <section class="catalogue-intro catalogue-intro-print">
+        <div class="catalogue-intro-copy">
           <p class="eyebrow">TREADZ Product Book</p>
+          <p class="catalogue-breadcrumb">Catalogue / Seasonal Range / 2026</p>
           <h1>Catalogue 2026</h1>
-          <p>
-            A compact presentation of the TREADZ range for showrooms, buyer meetings, and collection previews,
-            now with a more modern and premium visual direction.
+          <p class="catalogue-intro-text">
+            Browse the current TREADZ assortment in a cleaner catalogue format with merch-friendly sorting,
+            structured filters, and print access for meetings and collection reviews.
           </p>
         </div>
-        <div class="catalogue-badge">
-          <span>Launch Edition</span>
-          <strong>06 Styles</strong>
+        <div class="catalogue-intro-aside">
+          <div class="catalogue-stat-card">
+            <span>Styles</span>
+            <strong id="catalogue-product-count">00</strong>
+          </div>
+          <div class="catalogue-stat-card">
+            <span>Use Case</span>
+            <strong>Meetings + Presentations</strong>
+          </div>
+          <div class="catalogue-stat-card">
+            <span>Format</span>
+            <strong>Digital + Print Ready</strong>
+          </div>
         </div>
       </section>
 
-      <section class="catalogue-summary">
-        <article>
-          <span>Category</span>
-          <strong>Comfort Slippers</strong>
-        </article>
-        <article>
-          <span>Positioning</span>
-          <strong>Sporty + Everyday</strong>
-        </article>
-        <article>
-          <span>Market Fit</span>
-          <strong>Brand / Business</strong>
-        </article>
-        <article>
-          <span>Visual Style</span>
-          <strong>Modern 3D Display</strong>
-        </article>
-      </section>
+      <section class="catalogue-layout-v2 catalogue-layout-v2-print">
+        <aside class="catalogue-sidebar">
+          <div class="catalogue-sidebar-block">
+            <div class="catalogue-sidebar-head">
+              <p class="eyebrow">Browse Range</p>
+              <button class="catalogue-clear-button" type="button" id="catalogue-clear-filters">Clear</button>
+            </div>
+            <div class="catalogue-filter-root" id="catalogue-filters"></div>
+          </div>
 
-      <section id="catalogue-grid" class="catalogue-grid"></section>
+          <div class="catalogue-sidebar-promo">
+            <img src="assets/images/retail-display-shelf.jpg" alt="Retail display with TREADZ products">
+            <div>
+              <span>Retail View</span>
+              <strong>Use this page as a clean assortment presentation during buyer reviews.</strong>
+            </div>
+          </div>
+        </aside>
+
+        <div class="catalogue-results-shell">
+          <div class="catalogue-toolbar">
+            <div>
+              <p class="catalogue-toolbar-title" id="catalogue-active-heading">All Products</p>
+              <p class="catalogue-toolbar-copy"><span id="catalogue-result-count">0</span> styles shown</p>
+            </div>
+            <div class="catalogue-toolbar-actions">
+              <label class="catalogue-sort-label" for="catalogue-sort">Sort By</label>
+              <select id="catalogue-sort" class="catalogue-sort-select">
+                <option value="featured">Featured</option>
+                <option value="newest">Newest</option>
+                <option value="price-low">Price: Low To High</option>
+                <option value="price-high">Price: High To Low</option>
+                <option value="name">Name</option>
+              </select>
+            </div>
+          </div>
+
+          <section id="catalogue-grid" class="catalogue-product-grid catalogue-product-grid-print"></section>
+        </div>
+      </section>
 
       <section id="sizing" class="content-section sizing-section">
         <div class="section-heading">
